@@ -506,5 +506,6 @@
   "/genres/partymix/": "/genres/",
   "/genres/middle-of-the-road/": "/formats/middle-of-the-road/",
   "/genres/tropical/": "/genres/",
-  "/genres/timeless-classics/": "/formats/classic-hits/"
+  "/genres/timeless-classics/": "/formats/classic-hits/",
+  "/stations/ijsselstreek-radio-zuid-holland/": "/stations/ijsselstreek-radio/"
 }

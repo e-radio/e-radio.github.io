@@ -10467,14 +10467,14 @@
     ]
   },
   {
-    "slug": "ijsselstreek-radio-zuid-holland",
-    "stationuuid": "0e826146-ef01-4639-a2bf-f17f8e75091f",
+    "slug": "ijsselstreek-radio",
+    "stationuuid": "71ba2a43-ab05-4dad-b269-4806ebd7e558",
     "name": "Ijsselstreek Radio",
     "state": "South Holland",
     "city": "Naaldwijk",
-    "stream_url": "http://mediaserv38.live-streams.nl:8029/radio",
+    "stream_url": "https://mediaserv38.live-streams.nl:18029/radio",
     "homepage": "https://www.ijsselstreekradio.nl/",
-    "favicon": "/station-icons/nl/ijsselstreek-radio-zuid-holland.webp",
+    "favicon": "/station-icons/nl/ijsselstreek-radio.webp",
     "genres": [
       "dance",
       "pop"
@@ -10484,49 +10484,52 @@
     "codec": "MP3",
     "clickcount": 0,
     "lastcheckok": 1,
-    "votes": 8,
+    "votes": 3,
     "hls": 0,
     "ssl_error": 0,
     "geo_lat": 51.992489,
     "geo_long": 4.20763,
+    "nowplaying_url": "https://mediaserv38.live-streams.nl:18029/status-json.xsl?mount=%2Fradio",
+    "metadata_server": "icecast",
     "locationNames": {
       "en": {
         "city": "Naaldwijk",
         "state": "South Holland"
       }
     },
-    "nowplaying_url": "http://mediaserv38.live-streams.nl:8029/status-json.xsl?mount=%2Fradio",
-    "metadata_server": "icecast",
     "formats": [
       "00s",
       "80s",
       "90s",
       "hits",
       "top 40"
+    ],
+    "aliases": [
+      "ijsselstreek-radio-zuid-holland"
+    ],
+    "alternate_stationuuids": [
+      "0e826146-ef01-4639-a2bf-f17f8e75091f"
+    ],
+    "streams": [
+      {
+        "id": "alternative-1",
+        "label": "Alternative",
+        "url": "http://mediaserv38.live-streams.nl:8029/radio",
+        "bitrate": 256,
+        "codec": "MP3",
+        "nowplaying_url": "http://mediaserv38.live-streams.nl:8029/status-json.xsl?mount=%2Fradio",
+        "metadata_server": "icecast"
+      },
+      {
+        "id": "alternative-2",
+        "label": "Alternative",
+        "url": "http://mediaserv38.live-streams.nl:8029/low",
+        "bitrate": 128,
+        "codec": "MP3",
+        "nowplaying_url": "http://mediaserv38.live-streams.nl:8029/status-json.xsl?mount=%2Flow",
+        "metadata_server": "icecast"
+      }
     ]
-  },
-  {
-    "slug": "ijsselstreek-radio",
-    "stationuuid": "71ba2a43-ab05-4dad-b269-4806ebd7e558",
-    "name": "Ijsselstreek Radio",
-    "state": null,
-    "city": null,
-    "stream_url": "http://mediaserv38.live-streams.nl:8029/low",
-    "homepage": "https://www.ijsselstreekradio.nl/",
-    "favicon": "/station-icons/nl/ijsselstreek-radio.webp",
-    "genres": [],
-    "language": null,
-    "bitrate": 128,
-    "codec": "MP3",
-    "clickcount": 0,
-    "lastcheckok": 1,
-    "votes": 3,
-    "hls": 0,
-    "ssl_error": 0,
-    "geo_lat": null,
-    "geo_long": null,
-    "nowplaying_url": "http://mediaserv38.live-streams.nl:8029/status-json.xsl?mount=%2Flow",
-    "metadata_server": "icecast"
   },
   {
     "slug": "impact-radio",
